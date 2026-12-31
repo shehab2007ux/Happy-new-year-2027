@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Year 2027 Rocket Launch</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas id="scene" aria-label="Interactive New Year 2027 bottle rocket animation"></canvas>
+
+  <header class="hud">
+    <p id="hint" class="hint-pill">Drag the match out of the box to strike it, then touch the fuse</p>
+    <button
+      id="sound-toggle"
+      class="icon-btn"
+      type="button"
+      aria-pressed="true"
+      aria-label="Toggle sound effects"
+    >
+      <span class="audio-waves" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      Sound: On
+    </button>
+  </header>
+
+  <div id="announcer" class="sr-only" aria-live="polite"></div>
+
+  <section id="share-card" class="share-card" aria-label="Personalize and share" hidden>
+    <form id="share-form" class="share-form" autocomplete="off">
+      <div class="field-row">
+        <label class="field">
+          <span>Send to</span>
+          <input id="to-input" type="text" maxlength="24" placeholder="Everybody" />
+        </label>
+        <label class="field">
+          <span>From</span>
+          <input id="from-input" type="text" maxlength="24" placeholder="Your name" />
+        </label>
+      </div>
+
+      <div class="action-row">
+        <button id="copy-btn" class="btn btn-primary" type="button">Copy link</button>
+        <button id="replay-btn" class="btn btn-secondary" type="submit">Launch again</button>
+      </div>
+      <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</body>
+</html>
